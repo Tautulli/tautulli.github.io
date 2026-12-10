@@ -64,7 +64,7 @@
   text-align: center;
 }
 
-.support-button .col-md-3 a {
+.support-button a {
   padding-top: 7px;
   margin: 0 auto;
   border: 2px solid #ccc;
@@ -82,12 +82,12 @@
   transition: all 0.2s ease 0s;
 }
 
-.support-button .col-md-3 a:hover {
+.support-button a:hover {
   color: #E5A00D;
   border: 2px solid #E5A00D;
 }
 
-.support-button .col-md-3 a:hover {
+.support-button a:hover {
   text-decoration: none !important;
 }
 
